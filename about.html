@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SETEC INSTITUTE - About Us</title>
+  <link rel="icon" type="image/png" href="images/setec-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Battambang:wght@400;700&family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main Navigation">
+      <div class="nav-container">
+        <a href="index.html">
+          <img src="images/setec-banner-logo.png" alt="SETEC Institute" class="nav-brand-logo">
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+          <li><a href="contact.html" data-i18n="nav_contact">CONTACT US</a></li>
+          <li><a href="academic.html" data-i18n="nav_academic">ACADEMIC</a></li>
+          <li><a href="internship.html" data-i18n="nav_internship">INTERNSHIP</a></li>
+          <li><a href="facilities.html" data-i18n="nav_facilities">FACILITIES</a></li>
+          <li><a href="about.html" class="active" data-i18n="nav_about">ABOUT US</a></li>
+        </ul>
+        <div class="nav-right-group">
+          <div class="nav-flags" aria-label="Language Switcher">
+            <button type="button" class="flag-btn" data-lang="km" title="ភាសាខ្មែរ (Khmer)">
+              <span class="flag-box flag-kh"></span>
+            </button>
+            <button type="button" class="flag-btn" data-lang="en" title="English">
+              <span class="flag-box flag-uk"></span>
+            </button>
+          </div>
+          <img src="images/top-tagline.png" alt="Begin Your Education With Us, End With Job Opportunity" class="nav-tagline-img">
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="facility-slider" aria-label="SETEC Institute Photo Slideshow">
+        <input type="radio" name="fac-slide" id="fs1" checked>
+        <input type="radio" name="fac-slide" id="fs2">
+        <input type="radio" name="fac-slide" id="fs3">
+        <input type="radio" name="fac-slide" id="fs4">
+
+        <div class="facility-slides">
+          <div class="facility-slide"><img src="images/fac-setec.jpg" alt="SETEC Institute"></div>
+          <div class="facility-slide"><img src="images/fac-mis.jpg" alt="Management Information System"></div>
+          <div class="facility-slide"><img src="images/fac-design.jpg" alt="Design"></div>
+          <div class="facility-slide"><img src="images/fac-bit.jpg" alt="Business Information Technology"></div>
+        </div>
+
+        <div class="facility-dots">
+          <label for="fs1" title="SETEC Institute"></label>
+          <label for="fs2" title="MIS"></label>
+          <label for="fs3" title="Design"></label>
+          <label for="fs4" title="BIT"></label>
+        </div>
+      </div>
+
+      <section class="about-header">
+        <p data-i18n="about_subtitle" class="about-underline">About SETEC Institute</p>
+        <div class="about-logo-row">
+          <img src="images/about-left-decor.png" alt="Decorative Graphic" class="about-left-decor">
+          <img src="images/setec-logo.png" alt="SETEC Institute Logo" class="about-setec-logo">
+          <img src="images/about-right-decor.png" alt="Decorative Graphic" class="about-right-decor">
+        </div>
+      </section>
+
+      <img src="images/majors-logos.jpg" alt="DESIGN, MIS, BIT" class="majors-logos-img">
+
+      <section class="about-cards about-stacked">
+        <article class="about-card">
+          <h2 data-i18n="vision_title">Vision</h2>
+          <p data-i18n="vision_desc">SETEC continues to become a leading private establishment in providing tertiary education in Information Technology and Design in Cambodia and promote quality in education, management, researches and services to an international standard.</p>
+        </article>
+
+        <article class="about-card">
+          <h2 data-i18n="mission_title">Mission</h2>
+          <p data-i18n="mission_desc">In order to achieve its vision, SETEC educates and trains students to attain quality of knowledge and ethical values. This will assist them in grasping the job opportunities. To this end SETEC focuses on staff and teacher development, student services, curriculum modernization and facility improvement.</p>
+        </article>
+
+        <article class="about-card">
+          <h2 data-i18n="goal_title">Goal</h2>
+          <p data-i18n="goal_desc">SETEC is committed to achieve 5 main goals.</p>
+          <ol>
+            <li data-i18n="goal_1">To promote quality of curriculum development so as to respond to Cambodian educational policy as well as national and international job market.</li>
+            <li data-i18n="goal_2">To continue to enhance quality of tertiary education.</li>
+            <li data-i18n="goal_3">To promote infrastructure and facility.</li>
+            <li data-i18n="goal_4">To promote staff and teacher development.</li>
+            <li data-i18n="goal_5">To strengthen student services to ensure that students achieve success in their study and innovation.</li>
+          </ol>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-strip"></div>
+    <div class="footer-main" data-i18n="footer_text">Excellent Tertiary Education 2014</div>
+  </footer>
+  <script src="js/translate.js"></script>
+</body>
+</html>

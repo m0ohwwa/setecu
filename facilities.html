@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SETEC INSTITUTE - Facilities</title>
+  <link rel="icon" type="image/png" href="images/setec-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Battambang:wght@400;700&family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main Navigation">
+      <div class="nav-container">
+        <a href="index.html">
+          <img src="images/setec-banner-logo.png" alt="SETEC Institute" class="nav-brand-logo">
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html" data-i18n="nav_home">HOME</a></li>
+          <li><a href="contact.html" data-i18n="nav_contact">CONTACT US</a></li>
+          <li><a href="academic.html" data-i18n="nav_academic">ACADEMIC</a></li>
+          <li><a href="internship.html" data-i18n="nav_internship">INTERNSHIP</a></li>
+          <li><a href="facilities.html" class="active" data-i18n="nav_facilities">FACILITIES</a></li>
+          <li><a href="about.html" data-i18n="nav_about">ABOUT US</a></li>
+        </ul>
+        <div class="nav-right-group">
+          <div class="nav-flags" aria-label="Language Switcher">
+            <button type="button" class="flag-btn" data-lang="km" title="ភាសាខ្មែរ (Khmer)">
+              <span class="flag-box flag-kh"></span>
+            </button>
+            <button type="button" class="flag-btn" data-lang="en" title="English">
+              <span class="flag-box flag-uk"></span>
+            </button>
+          </div>
+          <img src="images/top-tagline.png" alt="Begin Your Education With Us, End With Job Opportunity" class="nav-tagline-img">
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="facility-slider" aria-label="Facilities Photo Slideshow">
+        <input type="radio" name="fac-slide" id="fs1" checked>
+        <input type="radio" name="fac-slide" id="fs2">
+        <input type="radio" name="fac-slide" id="fs3">
+        <input type="radio" name="fac-slide" id="fs4">
+
+        <div class="facility-slides">
+          <div class="facility-slide"><img src="images/fac-setec.jpg" alt="SETEC Institute"></div>
+          <div class="facility-slide"><img src="images/fac-mis.jpg" alt="Management Information System"></div>
+          <div class="facility-slide"><img src="images/fac-design.jpg" alt="Design"></div>
+          <div class="facility-slide"><img src="images/fac-bit.jpg" alt="Business Information Technology"></div>
+        </div>
+
+        <div class="facility-dots">
+          <label for="fs1" title="SETEC Institute"></label>
+          <label for="fs2" title="MIS"></label>
+          <label for="fs3" title="Design"></label>
+          <label for="fs4" title="BIT"></label>
+        </div>
+      </div>
+      <p class="facilities-intro" data-i18n="fac_intro">LECTURE ROOMS, COMPUTER ROOMS, DESIGN ROOMS, IT ROOMS, LIBRARY ROOMS, CANTEEN, CAR PARK.</p>
+
+      <section class="facilities-grid">
+        <article class="facility-card">
+          <div class="facility-top-bar"></div>
+          <div class="facility-body">
+            <span class="facility-icon">&#127979;</span>
+            <h2 data-i18n="fac_lecture_title">LECTURE ROOMS</h2>
+            <p data-i18n="fac_lecture_desc">Lecture rooms are equipped with air-cons and LCD projector to provide the best learning aids available to the students. The computers in the Lecture rooms are also connected to the Internet and academy networking for most effective learning.</p>
+          </div>
+        </article>
+
+        <article class="facility-card">
+          <div class="facility-top-bar"></div>
+          <div class="facility-body">
+            <span class="facility-icon">&#128187;</span>
+            <h2 data-i18n="fac_computer_title">COMPUTER ROOMS</h2>
+            <p data-i18n="fac_computer_desc">Our computer labs are equipped with air conditioning to provide students a comfortable and spacious learning environment. All computers are equipped with the latest computer technology to provide our students with the best training aids.</p>
+          </div>
+        </article>
+
+        <article class="facility-card">
+          <div class="facility-top-bar"></div>
+          <div class="facility-body">
+            <span class="facility-icon">&#127912;</span>
+            <h2 data-i18n="fac_design_title">DESIGN ROOMS</h2>
+            <p data-i18n="fac_design_desc">The design rooms are equipped with different traditional and modern tools in different rooms for the different units learning purposes.</p>
+          </div>
+        </article>
+
+        <article class="facility-card">
+          <div class="facility-top-bar"></div>
+          <div class="facility-body">
+            <span class="facility-icon">&#128268;</span>
+            <h2 data-i18n="fac_it_title">IT ROOMS</h2>
+            <p data-i18n="fac_it_desc">Dedicated IT rooms provide networking hardware, servers, and technical equipment for hands-on system administration and troubleshooting practice.</p>
+          </div>
+        </article>
+
+        <article class="facility-card">
+          <div class="facility-top-bar"></div>
+          <div class="facility-body">
+            <span class="facility-icon">&#128218;</span>
+            <h2 data-i18n="fac_library_title">LIBRARY ROOMS</h2>
+            <p data-i18n="fac_library_desc">Our library offers a quiet study space with academic textbooks, reference materials, and digital resources to support student research.</p>
+          </div>
+        </article>
+
+        <article class="facility-card">
+          <div class="facility-top-bar"></div>
+          <div class="facility-body">
+            <span class="facility-icon">&#127869;</span>
+            <h2 data-i18n="fac_canteen_title">CANTEEN</h2>
+            <p data-i18n="fac_canteen_desc">The campus canteen serves affordable, hygienic meals, snacks, and refreshments in a clean seating area for students and staff.</p>
+          </div>
+        </article>
+
+        <article class="facility-card">
+          <div class="facility-top-bar"></div>
+          <div class="facility-body">
+            <span class="facility-icon">&#128663;</span>
+            <h2 data-i18n="fac_carpark_title">CAR PARK</h2>
+            <p data-i18n="fac_carpark_desc">A secure and spacious parking area is available on campus for students, faculty, and visitors with cars and motorbikes.</p>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-strip"></div>
+    <div class="footer-main" data-i18n="footer_text">Excellent Tertiary Education 2014</div>
+  </footer>
+  <script src="js/translate.js"></script>
+</body>
+</html>
