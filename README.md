@@ -2,7 +2,8 @@
 
 A clean, responsive multi-page website built for **SETEC Institute** (Phnom Penh, Cambodia) using **HTML5**, **CSS3**, and **Vanilla JavaScript**.
 
----
+![Uploading image.png…]()
+
 
 ## Tech Stack
 
